@@ -1,0 +1,95 @@
+[
+  {
+    "document": {
+      "source": "sample.pdf",
+      "page": 1,
+      "processed_at": "2026-04-27T20:27:00.331636"
+    },
+    "extracted": {
+      "claim_ids": [
+        {
+          "value": "0823814694",
+          "type": "primary",
+          "line": "Claim number: 0823814694",
+          "line_index": 7,
+          "confidence": 0.95
+        }
+      ],
+      "names": [
+        {
+          "value": "Myrtle Burk",
+          "line": "Insured: Myrtle Burk",
+          "line_index": 10,
+          "confidence": 0.95
+        }
+      ],
+      "phones": [
+        {
+          "value": "330-528-4176",
+          "line": "330-528-4176",
+          "line_index": 18,
+          "confidence": 0.9
+        },
+        {
+          "value": "800-255-7828",
+          "line": "1-800-ALLSTATE (1-800-255-7828)",
+          "line_index": 38,
+          "confidence": 0.9
+        }
+      ],
+      "addresses": [
+        {
+          "value": "233 SUMMITVIEW DRIVE MCDONOUGH GA 30253",
+          "line": "233 SUMMITVIEW DRIVE MCDONOUGH GA 30253",
+          "line_index": 24,
+          "confidence": 0.9
+        }
+      ]
+    },
+    "raw": {
+      "text": "Allstate\nPage1of1\nInformation as of April 07, 2026\nAllstate Property and Casualty Ins\nce Company\nBP 01\nPO Box 660452\nClaim number: 0823814694\nDallasTX 75266\nDate of loss: March 26, 2026\nInsured: Myrtle Burk\n0002136N1\nSHELLPOINT\nDedicated claim contact:\nPOBOX7050\nYvette Lewis\nTROY,MI48007-7050\nDirect phone:\n330-528-4176\nVisit us anytime at MyClaim.com\nGo Paperless! Scan or visit\nAllstate.com/PaperlessNow\nPO1012002/09/08\nHello Shellpoint,\n233 SUMMITVIEW DRIVE MCDONOUGH GA 30253\n00002136N1 CLAIM.CO/NF F2\nWe have reviewed the policy for coverage and found that this is a duplicate claim.The correct claim number is\n0819963926 and was submitted by Myrtle Burk\nBased on the fact that this is a duplicate claim, we must respectfully close this claim without payment.\nWe reserve the right to use any and all defenses in addition to those described in this letter and defined under\nthe policy and applicable state law.\nIf I can be of further assistance to you or if you have questions regarding this letter or your claim, please\ncontact me.\nWe're here to help. If you need additional information, please visit MyClaim.com or contact us.\nState-specific communications:\nAny person who knowingly and with intent to defraud any insurance company or other person files an\npurpose of misleading, information concerning any fact material thereto commits a fraudulent insurance act,\nwhich is a crime and subjects such person to criminal and civil penalties.\n1-800-ALLSTATE (1-800-255-7828)\nGEN006",
+      "lines": [
+        "Allstate",
+        "Page1of1",
+        "Information as of April 07, 2026",
+        "Allstate Property and Casualty Ins",
+        "ce Company",
+        "BP 01",
+        "PO Box 660452",
+        "Claim number: 0823814694",
+        "DallasTX 75266",
+        "Date of loss: March 26, 2026",
+        "Insured: Myrtle Burk",
+        "0002136N1",
+        "SHELLPOINT",
+        "Dedicated claim contact:",
+        "POBOX7050",
+        "Yvette Lewis",
+        "TROY,MI48007-7050",
+        "Direct phone:",
+        "330-528-4176",
+        "Visit us anytime at MyClaim.com",
+        "Go Paperless! Scan or visit",
+        "Allstate.com/PaperlessNow",
+        "PO1012002/09/08",
+        "Hello Shellpoint,",
+        "233 SUMMITVIEW DRIVE MCDONOUGH GA 30253",
+        "00002136N1 CLAIM.CO/NF F2",
+        "We have reviewed the policy for coverage and found that this is a duplicate claim.The correct claim number is",
+        "0819963926 and was submitted by Myrtle Burk",
+        "Based on the fact that this is a duplicate claim, we must respectfully close this claim without payment.",
+        "We reserve the right to use any and all defenses in addition to those described in this letter and defined under",
+        "the policy and applicable state law.",
+        "If I can be of further assistance to you or if you have questions regarding this letter or your claim, please",
+        "contact me.",
+        "We're here to help. If you need additional information, please visit MyClaim.com or contact us.",
+        "State-specific communications:",
+        "Any person who knowingly and with intent to defraud any insurance company or other person files an",
+        "purpose of misleading, information concerning any fact material thereto commits a fraudulent insurance act,",
+        "which is a crime and subjects such person to criminal and civil penalties.",
+        "1-800-ALLSTATE (1-800-255-7828)",
+        "GEN006"
+      ]
+    }
+  }
+]
